@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<style>
+
+body{
+    width:420px;
+    padding:15px;
+    font-family:Arial;
+}
+
+button{
+
+    width:100%;
+    margin-top:8px;
+    padding:10px;
+}
+
+#list{
+
+    margin-top:15px;
+
+    max-height:350px;
+
+    overflow:auto;
+
+    border:1px solid #ddd;
+
+    padding:10px;
+
+    white-space:pre-wrap;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>주소 저장기</h2>
+
+<div id="count"></div>
+
+<button id="download">엑셀 다운로드</button>
+
+<button id="deleteSelected">선택삭제</button>
+<button id="clear">전체삭제</button>
+
+<div id="list"></div>
+
+<script src="popup.js"></script>
+
+</body>
+
+</html>
